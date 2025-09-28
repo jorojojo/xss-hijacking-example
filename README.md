@@ -1,0 +1,1 @@
+Simple example of XSS session hijacking, begin listening via "php -S 0.0.0.0:{YOUR_PORT}. Remember to replace the YOUR_IP value ./script.js with your IP address. 
